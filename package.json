@@ -1,0 +1,27 @@
+{
+  "name": "env-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that exposes environment variables",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "env-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["mcp", "environment", "variables"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
